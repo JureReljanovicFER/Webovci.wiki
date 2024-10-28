@@ -1,0 +1,1 @@
+## 2. Opis projektnog zadatka
