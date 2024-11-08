@@ -1,13 +1,13 @@
-### Programsko inženjerstvo
-Ak. god. 2022./2023.  
+# Programsko inženjerstvo ak.god 2024./2025
 
-### StanBlog  
-Dokumentacija, Rev. 1.0
+## Sveučilište u Zagrebu
 
+## Fakultet elektrotehnike i računarstva
 
-Grupa: Webovci  
-Voditelj: Jure Reljanović  
+# StanBlog  
 
-Datum predaje: -  
+Tim: TG10.1
 
-Nastavnik: Goran Rajić
+Ime tima: Webovci 
+
+Nastavnik: Vlado Sruk
