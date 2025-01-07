@@ -1,4 +1,4 @@
-# Dnevnik sastajanja
+# C.1 Dnevnik sastajanja
 
 **1. Sastanak**
   - Datum: 15. listopada 2024.
@@ -30,11 +30,11 @@
      - preraspodjela zadataka radi osiguranja da će prva verzija projekta biti dostavljena na vrijeme
 
 
-# Tablica aktivnosti
+# C.2 Tablica aktivnosti
 
-# Dijagram pregleda promjena
+# C.3 Dijagram pregleda promjena
 
-# Kjučni izazovi i rješenja
+# C.4 Kjučni izazovi i rješenja
 
 Opis izazova: Neusklađenost programske potpore članova tima.
 Rješenje: Pronađeni su kvalitetni programi kojima se može pristupiti studentskim mail-om koje su preuzeli svi članovi tima.
