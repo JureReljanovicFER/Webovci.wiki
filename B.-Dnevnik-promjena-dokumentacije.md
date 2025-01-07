@@ -9,3 +9,4 @@
 | 0.6 | Dodan opis baze podataka| Jure Reljanović | 08.11.2024. |
 | 0.7 | Dodani dijagrami razreda | Jure Reljanović | 08.11.2024. |
 | 1.0 | Verzija prve predaje | Jure Reljanović | 14.11.2024. |
+| 1.1 | Napravljen predložak završne verzije | Lovro Mihaljević | 07.01.2025. |
