@@ -6,8 +6,8 @@
 
 # StanBlog  
 
-Tim: TG10.1
+##### Tim: TG10.1
 
-Ime tima: Webovci 
+##### Ime tima: Webovci 
 
-Nastavnik: Vlado Sruk
+##### Nastavnik: Vlado Sruk
