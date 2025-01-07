@@ -35,3 +35,15 @@
 # Dijagram pregleda promjena
 
 # Kjučni izazovi i rješenja
+
+Opis izazova: Neusklađenost programske potpore članova tima.
+Rješenje: Pronađeni su kvalitetni programi kojima se može pristupiti studentskim mail-om koje su preuzeli svi članovi tima.
+
+Opis izazova: Loše usklađivanje poslova i nepreglednost količine sati rada uloženog po osobi pri tjednom zadavanju poslova.
+Rješenje: Umjesto tjednih zadataka, utvrđena su dva trosatna termina kada bi se održavali online sastanci (grupni rad).
+
+Opis izazova: Poteškoće u povezivanju frontend-a i backend-a.
+Rješenje: Usklađivanje podataka koji se šalju između backend-a i frontend-a i utvrđivanje koji od tih podataka su nužni.
+
+Opis izazova: Poteškoće pri deploymentu.
+Rješenje: Jasno dokumentirana i provjerena veza između različitih baza podataka, sučelja i klasa.
