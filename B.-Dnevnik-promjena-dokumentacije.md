@@ -1,4 +1,4 @@
-## B. Dnevnik promjena dokumentacije
+## B.1 Dnevnik promjena dokumentacije
 | Rev. | Opis promjene/dodatka | Autori | Datum|
 | :- | :- | :- | :- |
 | 0.1 | Dokumentiranje opisa projektnog zadatka | Jure Reljanović | 29.10.2024. |
