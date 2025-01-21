@@ -29,6 +29,27 @@
      - pregled trenutnog napretka
      - preraspodjela zadataka radi osiguranja da će prva verzija projekta biti dostavljena na vrijeme
 
+**5. Sastanak**
+  - Datum: 20. prosinca 2024.
+  - Prisustvovali: J. Reljanović, F. Ćirić, T. Gregorić, H. Katilović, L. Mihaljević, Lj. Jerončić, G. Franković
+  - Teme sastanka
+     - pregled trenutnog napretka
+     - raspodijela zadataka za drugu verziju
+
+**6. Sastanak**
+  - Datum: 13. siječnja 2025.
+  - Prisustvovali: J. Reljanović, F. Ćirić, T. Gregorić, H. Katilović, L. Mihaljević, Lj. Jerončić, G. Franković
+  - Teme sastanka
+     - pregled trenutnog napretka
+     - razglabanje o aktualnim tehničkim problemima 
+
+**7. Sastanak**
+  - Datum: 22. siječnja 2024.
+  - Prisustvovali: J. Reljanović, F. Ćirić, T. Gregorić, H. Katilović, L. Mihaljević, Lj. Jerončić, G. Franković
+  - Teme sastanka
+     - pregled trenutnog napretka
+     - preraspodjela zadataka radi osiguranja da će druga verzija projekta biti dostavljena na vrijeme
+     
 
 # C.2 Tablica aktivnosti
 
