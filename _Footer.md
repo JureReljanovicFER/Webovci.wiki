@@ -1,8 +1,10 @@
-6.0 Ispitivanje komponenti
-Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih u razredima sustava. Ovdje je potrebno izolirati svaku komponentu kako bi se testirala njezina ispravnost i reakcija na različite scenarije.
+# 6.0 Ispitivanje programskog rješenja
+  Ovo poglavlje treba opissti provedena ispitivanja implementiranih funkcionalnosti na razini komponenti i sustava. Fokus je na odabiru i izvedbi ispitnih slučajeva koji obuhvaćaju redovne, rubne uvjete i testiranje grešaka, kao i upotrebu odgovarajućih alata za provedbu testiranja.
 
-6.1 Testovi komponenata
+## 6.1 Ispitivanje komponenata
+  Cilj ispitivanja komponenti je provjera osnovnih funkcionalnosti implementiranih u razredima sustava. Ovdje je potrebno izolirati svaku komponentu kako bi se testirala njezina ispravnost i reakcija na različite scenarije.
 Test 1
+
 1.Dodavanje novog usera s jedinstvenim e-mailom
 2.Ulazni podaci:
 {
