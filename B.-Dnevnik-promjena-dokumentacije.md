@@ -11,3 +11,4 @@
 | 1.0 | Verzija prve predaje | Jure Reljanović | 14.11.2024. |
 | 1.1 | Napravljen predložak završne verzije | Lovro Mihaljević | 07.01.2025. |
 | 1.5 | Dodan opis tehnologija korištenih za izradu aplikacije | Jure Reljanović | 21.01.2025. |
+| 1.6 | Dodani svi traženi dijagrami | Lovro Mihaljević | 24.01.2025. |
