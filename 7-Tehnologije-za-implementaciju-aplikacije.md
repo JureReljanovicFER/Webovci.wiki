@@ -1,4 +1,4 @@
-### 7.1 Korištene tehnologije i alati 
+# 7.1 Korištene tehnologije i alati 
 
 1. **Programski jezici:** JavaScript 16.13 na klijentskoj strani aplikacije i Java 21 na poslužiteljskoj strani aplikacije
 2. **Radni okviri i biblioteke:**
