@@ -53,7 +53,13 @@
 
 # C.2 Tablica aktivnosti
 
+![Tablica aktivnosti](https://drive.google.com/uc?export=view&id=18aH8zH_z5X6vg1WaOL5em08Py2QlQSlB)
+Slika C.1 Tablica aktivnosti
+
 # C.3 Dijagram pregleda promjena
+
+![Dijagram pregleda promjena](https://drive.google.com/uc?export=view&id=1WwMYoUzIj9O_pBAY1ofisTNyzBCFTkAV)
+Slika 5.1 Dijagram pregleda promjena
 
 # C.4 Kjučni izazovi i rješenja
 
