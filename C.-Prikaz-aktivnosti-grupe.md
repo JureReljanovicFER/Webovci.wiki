@@ -59,7 +59,7 @@ Slika C.1 Tablica aktivnosti
 # C.3 Dijagram pregleda promjena
 
 ![Dijagram pregleda promjena](https://drive.google.com/uc?export=view&id=1WwMYoUzIj9O_pBAY1ofisTNyzBCFTkAV)
-Slika 5.1 Dijagram pregleda promjena
+Slika C.2 Dijagram pregleda promjena
 
 # C.4 Kjučni izazovi i rješenja
 
