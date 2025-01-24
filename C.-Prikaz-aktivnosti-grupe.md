@@ -44,7 +44,7 @@
      - razglabanje o aktualnim tehničkim problemima 
 
 **7. Sastanak**
-  - Datum: 22. siječnja 2024.
+  - Datum: 22. siječnja 2025.
   - Prisustvovali: J. Reljanović, F. Ćirić, T. Gregorić, H. Katilović, L. Mihaljević, Lj. Jerončić, G. Franković
   - Teme sastanka
      - pregled trenutnog napretka
