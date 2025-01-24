@@ -1,5 +1,3 @@
-### 9.1 Zaključak i budući rad 
-
 Izrada projektnog zadatka trajala je cijeli semestar, tijekom kojeg smo timski radili na razvoju aplikacije za kolegij na fakultetu. Projekt je obuhvatio korištenje tehnologija kao što su Java, Spring Boot, React, Docker te Render za deployment.
 
 **Vrijeme izrade i tehnički izazovi**
